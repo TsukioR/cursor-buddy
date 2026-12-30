@@ -8,11 +8,13 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 
 1. Click the link above. The file downloads straight away.
 2. Open **Cursor-Buddy-Setup.exe** and click **Install**.
-3. Pick your animal, click **Apply**, then **Start**. Open Cursor Buddy again to stop it.
+3. Pick your animal, click **Apply**, then **Start**. The menu gets small and moves to a corner of your screen. You stop your animal there too.
 
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
 - **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
+- **Any size you like:** under **Settings** each animal has a bar that shows how big it will really be.
+- **Out of your way:** pick the corner for the small menu, minimize it, or hide it with the crossed-out eye. Open Cursor Buddy again to bring it back.
 - **Your pointer** becomes a little dot or stays your normal arrow, both in any color you like.
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
