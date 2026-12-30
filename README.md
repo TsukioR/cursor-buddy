@@ -1,2 +1,26 @@
-# cursor-buddy
-A little animal that chases your mouse pointer. For Windows.
+# Cursor Buddy
+
+A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the puppy or the dragon.
+
+![Cursor Buddy's window](window.png)
+
+## [Download Cursor Buddy for Windows](https://github.com/TsukioR/cursor-buddy/releases/latest/download/Cursor-Buddy-Setup.exe)
+
+1. Click the link above. The file downloads straight away.
+2. Open **Cursor-Buddy-Setup.exe** and click **Install**.
+3. Pick your animal, click **Apply**, then **Start**. Open Cursor Buddy again to stop it.
+
+Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
+
+- **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
+- **Your pointer** becomes a dot in any color you like, or stays your normal arrow.
+- **To remove it**, open Windows Settings, then Apps.
+- Made and tested on Windows 10 (64-bit).
+
+When its window opens, the app looks here for a newer version. It sends nothing about you.
+
+---
+
+© 2026 Tsuki.oRg. All rights reserved. Free to download and use, and you may share the unchanged setup file. You may not sell it, change it, or copy its animals, drawings, animations or code without written permission. It comes without any warranty.
+
+The dragon is modelled on artwork by SHESTERRNI, with the artist's permission.
