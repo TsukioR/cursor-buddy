@@ -13,7 +13,7 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
 - **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
-- **Your pointer** becomes a dot in any color you like, or stays your normal arrow.
+- **Your pointer** becomes a little dot or stays your normal arrow, both in any color you like.
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
 
