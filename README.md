@@ -13,8 +13,9 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
 - **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
-- **Any size you like:** under **Settings** each animal has a bar that shows how big it will really be.
-- **Out of your way:** pick the corner for the small menu, minimize it, or hide it with the crossed-out eye. Open Cursor Buddy again to bring it back.
+- **Any size you like:** click an animal and a bar appears, with the animal next to it as big as it will really be.
+- **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under **Settings**.
+- **Out of your way:** pick the corner for the small menu, minimize it, or hide it with the crossed-out eye. Open Cursor Buddy again to bring it back. The square button makes the menu big again.
 - **Your pointer** becomes a little dot or stays your normal arrow, both in any color you like.
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
