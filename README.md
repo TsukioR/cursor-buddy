@@ -20,8 +20,9 @@ Windows may say it doesn't know this app yet, because it is new and made by one 
 - **Your colors:** pick any background for the menu. There is a color blind mode, stronger contrast and a bigger menu too, all under the gear.
 - **Sounds**, if you want them: switch them on under the gear.
 - **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under the gear.
+- **A small menu:** names, sizes and colors only show when you click an animal or a pointer. The little arrows keep them open.
 - **Out of your way:** pick the corner for the small menu, minimize it, or hide it with the crossed-out eye. Open Cursor Buddy again to bring it back. The square button makes the menu big again.
-- **Your pointer** becomes a little dot or stays your normal arrow, both in any color you like.
+- **Your pointer** becomes a little dot or stays your normal arrow. Click either one and the color wheel pops up: any color you like.
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
 
