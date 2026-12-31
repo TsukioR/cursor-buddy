@@ -2,7 +2,7 @@
 
 # Cursor Buddy
 
-A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the puppy or the wyvern, a small dragon.
+A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the dog or the ferret. There is a wyvern too, a small dragon, but it is locked: you need a code for it.
 
 ![Cursor Buddy's window](window.png)
 
@@ -15,7 +15,7 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
 - **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
-- **Any size you like**, from 50% to 500%: click an animal and a bar appears, with the animal next to it as big as it will really be.
+- **Any size you like**, from 50% to 500%: click an animal and a bar appears, with the animal next to it as big as it will really be. The ferret has a second bar that makes it longer.
 - **Mouse button 4** (on the side of your mouse) makes your animal go away and come back. Pick another button or key under the gear, in Keybinds.
 - **Got an idea?** Click the speech bubble and write it down. Only the maker reads it.
 - **Name your animals:** click one and type its name.
