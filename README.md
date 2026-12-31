@@ -1,6 +1,8 @@
+<img src="logo.png" width="96" alt="Cursor Buddy logo">
+
 # Cursor Buddy
 
-A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the puppy or the dragon.
+A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the puppy or the wyvern, a small dragon.
 
 ![Cursor Buddy's window](window.png)
 
