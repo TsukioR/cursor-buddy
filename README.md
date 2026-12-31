@@ -13,7 +13,9 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
 - **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
-- **Any size you like:** click an animal and a bar appears, with the animal next to it as big as it will really be.
+- **Any size you like**, from 50% to 500%: click an animal and a bar appears, with the animal next to it as big as it will really be.
+- **Mouse button 4** (on the side of your mouse) makes your animal go away and come back. Pick another button or key under the gear, in Keybinds.
+- **Got an idea?** Click the speech bubble and write it down. Only the maker reads it.
 - **Name your animals:** click one and type its name.
 - **Your colors:** pick any background for the menu. There is a color blind mode, stronger contrast and a bigger menu too, all under the gear.
 - **Sounds**, if you want them: switch them on under the gear.
@@ -23,7 +25,7 @@ Windows may say it doesn't know this app yet, because it is new and made by one 
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
 
-When its window opens, the app looks here for a newer version. It sends nothing about you.
+When its window opens, the app looks here for a newer version. It sends nothing about you. Only if you use the suggestion box, it sends what you wrote there, your name if you fill it in, and the app's version number.
 
 ---
 
