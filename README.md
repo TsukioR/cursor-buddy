@@ -10,7 +10,8 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 
 1. Click the link above. The file downloads straight away.
 2. Open **Cursor-Buddy-Setup.exe** and click **Install**.
-3. Pick your animal, click **Apply**, then **Start**. Only the menu's title stays, in a corner of your screen. Click the little arrow above it and the menu pops up. You stop your animal there too.
+3. A short tutorial shows you every button. You can see it again under the gear.
+4. Pick your animal, click **Apply**, then **Start**. Only the menu's title stays, in a corner of your screen. Click the little arrow above it and the menu pops up. You stop your animal there too.
 
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
@@ -19,16 +20,17 @@ Windows may say it doesn't know this app yet, because it is new and made by one 
 - **Mouse button 4** (on the side of your mouse) makes your animal go away and come back. Pick another button or key under the gear, in Keybinds.
 - **Got an idea?** Click the speech bubble and write it down. Only the maker reads it.
 - **Name your animals:** click one and type its name.
+- **An account, only if you want one:** click **Sign in** and make one with your email. It saves your pets' names, sizes and colors, and your settings, and brings them back on another computer. Everything works without one.
 - **Your colors:** pick any background for the menu. There is a color blind mode, stronger contrast and a bigger menu too, all under the gear.
 - **Sounds**, if you want them: switch them on under the gear.
 - **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under the gear.
 - **A small menu:** names, sizes and colors only show when you click an animal or a pointer. The little arrows keep them open.
-- **Out of your way:** pick the corner for the small menu, minimize it, or hide it with the crossed-out eye. Open Cursor Buddy again to bring it back. The square button makes the menu big again.
+- **Out of your way:** the square button makes the small menu big, and the one with two squares makes it small again. Hold your pointer over the two squares to choose the corner for the small menu. The line puts the menu down in the taskbar.
 - **Your pointer** becomes a little dot or stays your normal arrow. Click either one and the color wheel pops up: any color you like.
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
 
-When its window opens, the app looks here for a newer version. It sends nothing about you. Only if you use the suggestion box, it sends what you wrote there, your name if you fill it in, and the app's version number.
+When its window opens, the app looks here for a newer version. It sends nothing about you unless you want it to: what you write in the suggestion box, and your email and settings if you make an account. [What is kept, and where](PRIVACY.md)
 
 ---
 
