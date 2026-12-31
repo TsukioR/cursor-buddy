@@ -31,5 +31,3 @@ When its window opens, the app looks here for a newer version. It sends nothing 
 ---
 
 © 2026 Tsuki.oRg. All rights reserved. Free to download and use, and you may share the unchanged setup file. You may not sell it, change it, or copy its animals, drawings, animations or code without written permission. It comes without any warranty.
-
-The dragon is modelled on artwork by SHESTERRNI, with the artist's permission.
