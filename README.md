@@ -8,13 +8,16 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 
 1. Click the link above. The file downloads straight away.
 2. Open **Cursor-Buddy-Setup.exe** and click **Install**.
-3. Pick your animal, click **Apply**, then **Start**. The menu gets small and moves to a corner of your screen. You stop your animal there too.
+3. Pick your animal, click **Apply**, then **Start**. Only the menu's title stays, in a corner of your screen. Click the little arrow above it and the menu pops up. You stop your animal there too.
 
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
 - **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
 - **Any size you like:** click an animal and a bar appears, with the animal next to it as big as it will really be.
-- **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under **Settings**.
+- **Name your animals:** click one and type its name.
+- **Your colors:** pick any background for the menu. There is a color blind mode, stronger contrast and a bigger menu too, all under the gear.
+- **Sounds**, if you want them: switch them on under the gear.
+- **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under the gear.
 - **Out of your way:** pick the corner for the small menu, minimize it, or hide it with the crossed-out eye. Open Cursor Buddy again to bring it back. The square button makes the menu big again.
 - **Your pointer** becomes a little dot or stays your normal arrow, both in any color you like.
 - **To remove it**, open Windows Settings, then Apps.
