@@ -31,7 +31,7 @@ It travels over a secure connection (HTTPS) to Forminit (https://forminit.com), 
 
 If you don't want to send anything, just don't make an account and don't use the suggestion box. Everything else works without them.
 
-Updates: when its window opens, the app looks at its page on GitHub (https://github.com/TsukioR/cursor-buddy) for a newer version. It sends nothing about you with that. Like every website, GitHub can see your internet address (IP address). The app from the Microsoft Store is updated by the Store instead.
+Updates: when its window opens, and every three hours while it runs, the app looks at its page on GitHub (https://github.com/TsukioR/cursor-buddy) for a newer version. If there is one, a message on your computer tells you once. It sends nothing about you with that. Like every website, GitHub can see your internet address (IP address). The app from the Microsoft Store is updated by the Store instead.
 
 ## How long it is kept, and how to have it deleted
 
