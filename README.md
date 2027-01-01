@@ -2,7 +2,7 @@
 
 # Cursor Buddy
 
-A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the dog or the ferret. There is a wyvern too, a small dragon, but it is locked: you need a code for it.
+A little animal that lives on your screen and chases your mouse pointer. Pick the bunny, the dog, the ferret or the wiener dog. There is a wyvern too, a small dragon, but it is locked: you need a code for it.
 
 ![Cursor Buddy's window](window.png)
 
@@ -15,7 +15,8 @@ A little animal that lives on your screen and chases your mouse pointer. Pick th
 
 Windows may say it doesn't know this app yet, because it is new and made by one person. If you trust it, click **More info**, then **Run anyway**.
 
-- **New versions** come with one click on **Update** in the app. The small "i" shows what's new.
+- **New versions** come with one click on **Update** in the app. A message on your computer tells you when there is one. The small "i" shows what's new.
+- **Your four favorites:** the menu has four places for animals. Click **More animals** and drag a name onto a place to change who is there. Drag an animal onto the list to take it out.
 - **Any size you like**, from 50% to 500%: click an animal and a bar appears, with the animal next to it as big as it will really be. The ferret has a second bar that makes it longer.
 - **Mouse button 4** (on the side of your mouse) makes your animal go away and come back. Pick another button or key under the gear, in Keybinds.
 - **Got an idea?** Click the speech bubble and write it down. Only the maker reads it.
@@ -25,12 +26,12 @@ Windows may say it doesn't know this app yet, because it is new and made by one 
 - **Sounds**, if you want them: switch them on under the gear.
 - **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under the gear.
 - **A small menu:** names, sizes and colors only show when you click an animal or a pointer. The little arrows keep them open.
-- **Out of your way:** the square button makes the small menu big, and the one with two squares makes it small again. Hold your pointer over the two squares to choose the corner for the small menu. The line puts the menu down in the taskbar.
+- **Out of your way:** the square button makes the small menu big, and the one with two squares makes it small again. Hold your pointer over the two squares to choose the corner for the small menu, or drag it close to a corner and let go. The line puts the menu down in the taskbar.
 - **Your pointer** becomes a little dot or stays your normal arrow. Click either one and the color wheel pops up: any color you like.
 - **To remove it**, open Windows Settings, then Apps.
 - Made and tested on Windows 10 (64-bit).
 
-When its window opens, the app looks here for a newer version. It sends nothing about you unless you want it to: what you write in the suggestion box, and your email and settings if you make an account. [What is kept, and where](PRIVACY.md)
+When its window opens, and every three hours while it runs, the app looks here for a newer version. It sends nothing about you unless you want it to: what you write in the suggestion box, and your email and settings if you make an account. [What is kept, and where](PRIVACY.md)
 
 ---
 
