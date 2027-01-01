@@ -17,7 +17,9 @@ Windows may say it doesn't know this app yet, because it is new and made by one 
 
 - **New versions** come with one click on **Update** in the app. A message on your computer tells you when there is one. The small "i" shows what's new.
 - **Your four favorites:** the menu has four places for animals. Click **More animals** and drag a name onto a place to change who is there. Drag an animal onto the list to take it out.
-- **Any size you like**, from 50% to 500%: click an animal and a bar appears, with the animal next to it as big as it will really be. The ferret has a second bar that makes it longer.
+- **Hold down a mouse button** and your animal hangs onto your pointer and swings along, until you let go.
+- **Any size you like**, from 50% to 200%: click an animal and a bar appears, with the animal next to it as big as it will really be. The ferret and the wiener dog have a second bar that makes them longer.
+- **Eye colors:** blue, green, red or brown, for every animal.
 - **Mouse button 4** (on the side of your mouse) makes your animal go away and come back. Pick another button or key under the gear, in Keybinds.
 - **Got an idea?** Click the speech bubble and write it down. Only the maker reads it.
 - **Name your animals:** click one and type its name.
