@@ -21,11 +21,13 @@ Windows may say it doesn't know this app yet, because it is new and made by one 
 - **Any size you like**, from 50% to 200%: click an animal and a bar appears, with the animal next to it as big as it will really be. The ferret and the wiener dog have a second bar that makes them longer.
 - **Eye colors:** blue, green, red or brown, for every animal.
 - **Mouse button 4** (on the side of your mouse) makes your animal go away and come back. Pick another button or key under the gear, in Keybinds.
+- **Mouse button 5 is "Idle Your Pet":** your animal goes to a corner, plays and falls asleep. Press it again, or click, and it comes back.
 - **Got an idea?** Click the speech bubble and write it down. Only the maker reads it.
 - **Name your animals:** click one and type its name.
 - **An account, only if you want one:** click **Sign in** and make one with your email. It saves your pets' names, sizes and colors, and your settings, and brings them back on another computer. Everything works without one.
 - **Your colors:** pick any background for the menu. There is a color blind mode, stronger contrast and a bigger menu too, all under the gear.
-- **Sounds**, if you want them: switch them on under the gear.
+- **Hidden animations:** if you'd rather have your animal just sleep in the corner, without playing first, switch on "Hidden animations" under the gear, in Accessibility.
+- **Quiet little sounds:** make them louder or switch them off under the gear, in Audio.
 - **On top of your games:** the small menu stays in front of them. If a game still covers it, set that game to "borderless" or "windowed". You can turn this off under the gear.
 - **A small menu:** names, sizes and colors only show when you click an animal or a pointer. The little arrows keep them open.
 - **Out of your way:** the square button makes the small menu big, and the one with two squares makes it small again. Hold your pointer over the two squares to choose the corner for the small menu, or drag it close to a corner and let go. The line puts the menu down in the taskbar.
