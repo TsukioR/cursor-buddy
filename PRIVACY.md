@@ -7,17 +7,17 @@ In short: Cursor Buddy has no ads and no tracking, and you don't need an account
 ## What stays on your computer
 
 - Your settings: the names, sizes and colors you pick, your keybinds and how the menu looks. They are saved in Windows on your own computer. They are only sent somewhere if you make an account (see below).
-- Whether you have unlocked the wyvern. This is never sent.
-- Your mouse and keybinds: while an animal is out, the app looks at where your pointer is, whether you click, and whether you press one of the keybinds you set. It needs that to move the animal. It doesn't save it or send it, and it doesn't record what you type in other apps.
+- Whether you have unlocked the wyvern or the knight. This is never sent.
+- Your mouse and keybinds: while a buddy is out, the app looks at where your pointer is, whether you click, and whether you press one of the keybinds you set. It needs that to move the buddy. It doesn't save it or send it, and it doesn't record what you type in other apps.
 - If you sign in to an account: your email address and a key that keeps you signed in, locked by Windows so that only you can use them on this computer. Your password is never saved on your computer.
 
 ## What is sent, and when
 
-**The account**, only if you make one or sign in. It keeps your animals and settings, so you have them on another computer too. It sends:
+**The account**, only if you make one or sign in. It keeps your buddies and settings, so you have them on another computer too. It sends:
 
 - your email address, to know the account is yours and to send you a link when you make the account or forget your password. You get no other emails,
 - your password. It is kept in a scrambled form, so nobody can read it, not even the maker,
-- your animals' names, sizes and colors, and your settings.
+- your buddies' names, sizes and colors, and your settings.
 
 It travels over a secure connection (HTTPS) to Google Firebase (https://firebase.google.com/support/privacy), the service of Google that keeps the accounts for the maker of Cursor Buddy, in the United States. Firebase also sees your internet address (IP address) and the time you sign in, and uses that to keep the accounts safe. Nobody else who uses the app can see your account. The maker can see the email addresses and the saved settings, but only looks when something needs fixing or when you ask. They are not sold, not shown to other people, and not used for ads.
 
